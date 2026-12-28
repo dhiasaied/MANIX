@@ -8,7 +8,7 @@
 
 MANIX is a Flutter application built around a single idea: you describe a task, watch it being worked through step by step, and receive a finished piece that you can open, edit and share. It produces slide decks, one-page websites, documents, spreadsheets, posters, small games and research briefs.
 
-The concept and screen flow are inspired by the public presentation of the [Manus](https://manus.im) mobile app. The name, mark, palette, typography, wording, artwork and code of MANIX are original, and the project is not affiliated with Manus.
+The name, mark, palette, typography, wording, artwork and code of MANIX are original, and the project is not affiliated with Manus.
 
 > **How the agent works in this version.** MANIX ships with an on-device agent made of deterministic rules, not a language model. It structures, calculates and lays out what you give it. It does not browse the web, and it never invents facts: places that only you can fill are marked "Add". A piece is composed immediately, and the visible steps are a timed presentation of that work. The `Agent` interface is the point where a hosted model can be connected later.
 
